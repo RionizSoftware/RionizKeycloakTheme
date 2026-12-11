@@ -64,7 +64,7 @@ export default function SelectAuthenticator(props: PageProps<Extract<KcContext, 
 
                                 <ListItemText
                                     primary={
-                                        <Typography variant="body1" fontWeight="medium">
+                                        <Typography variant="body1" sx={{ fontWeight: "medium" }}>
                                             {advancedMsg(authenticationSelection.displayName)}
                                         </Typography>
                                     }
